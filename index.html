@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jony Earl S. Caoalo - Home</title>
+    <style>
+        /* Global Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            height: 100%;
+            font-family: 'Arial', sans-serif;
+            overflow-x: hidden;
+        }
+
+        body {
+            background: url('Lucas.jpg') no-repeat center center fixed;
+            background-size: cover;
+            position: relative;
+        }
+
+        /* Particle overlay */
+        .particles {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Animated gradient overlay */
+        .gradient-overlay {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(270deg, rgba(255,204,0,0.3), rgba(0,204,255,0.3));
+            background-size: 400% 400%;
+            animation: gradientAnimation 15s ease infinite;
+            z-index: 2;
+        }
+
+        @keyframes gradientAnimation {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        /* Container for homepage content */
+        .container {
+            position: relative;
+            z-index: 3;
+            max-width: 800px;
+            margin: 100px auto;
+            background-color: rgba(0,0,0,0.6);
+            backdrop-filter: blur(10px);
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(0,0,0,0.7);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 40px rgba(0,0,0,0.9);
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #ffffff;
+            -webkit-text-stroke: 1px #000000;
+            margin-bottom: 20px;
+        }
+
+        p.subtitle {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            -webkit-text-stroke: 0.8px #000000;
+        }
+
+        /* Navigation Buttons */
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .nav-buttons a {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #ffcc00;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            border-radius: 12px;
+            transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+            -webkit-text-stroke: 0.5px #000000;
+        }
+
+        .nav-buttons a:hover {
+            background-color: #e6b800;
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #ffcc00;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container {
+                margin: 50px 20px;
+                padding: 40px 30px;
+            }
+
+            h1 {
+                font-size: 2.2em;
+            }
+
+            p.subtitle {
+                font-size: 1.1em;
+            }
+
+            .nav-buttons a {
+                padding: 12px 25px;
+                font-size: 1em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                margin: 30px 15px;
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            p.subtitle {
+                font-size: 1em;
+            }
+
+            .nav-buttons a {
+                padding: 10px 20px;
+                font-size: 0.95em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animated Gradient Overlay -->
+    <div class="gradient-overlay"></div>
+
+    <!-- Optional Particle Effects -->
+    <canvas id="particles-js" class="particles"></canvas>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Jony Earl S. Caoalo</h1>
+        <p class="subtitle">Criminology Student | Martial Artist | Model | Researcher</p>
+
+        <div class="nav-buttons">
+            <a href="about.html">About Me</a>
+            <a href="blog.html">Hobbies</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Particle JS Script -->
+    <script>
+        // Simple particle effect
+        const canvas = document.getElementById('particles-js');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function createParticles(num) {
+            particles = [];
+            for(let i = 0; i < num; i++){
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 2 + 1,
+                    dx: (Math.random() - 0.5) * 0.5,
+                    dy: (Math.random() - 0.5) * 0.5
+                });
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0,0,canvas.width,canvas.height);
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+                ctx.fillStyle = 'rgba(255,255,255,0.7)';
+                ctx.fill();
+                p.x += p.dx;
+                p.y += p.dy;
+
+                if(p.x < 0 || p.x > canvas.width) p.dx *= -1;
+                if(p.y < 0 || p.y > canvas.height) p.dy *= -1;
+            });
+            requestAnimationFrame(animate);
+        }
+
+        createParticles(100);
+        animate();
+    </script>
+</body>
+</html>
