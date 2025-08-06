@@ -1,195 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Me</title>
-  <style>
-    /* Reset some default browser styles */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Jony Earl S. Caoalo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('w.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            padding: 50px;
+        }
 
-    /* Body styles */
-    body {
-      font-family: 'Arial', sans-serif;
-      background-image: url('w.jpg');
-      background-size: cover;
-      background-position: center;
-      color: white;
-      text-align: center;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      overflow: hidden;
-      animation: backgroundAnimation 30s infinite linear;
-    }
+        h1 {
+            text-align: center;
+            color: #FFD700;
+            font-size: 36px;
+        }
 
-    /* Background Animation */
-    @keyframes backgroundAnimation {
-      0% { background-position: center; }
-      50% { background-position: left center; }
-      100% { background-position: right center; }
-    }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 8px;
+        }
 
-    /* Header Styles */
-    h1 {
-      font-size: 3.5rem;
-      margin-bottom: 20px;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-weight: bold;
-      -webkit-text-stroke: 2px black;
-    }
+        .content img {
+            width: 100%;
+            max-width: 200px;
+            border-radius: 50%;
+            margin: 20px auto;
+            display: block;
+        }
 
-    /* Profile Image */
-    .profile-image {
-      width: 200px;
-      height: 200px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 5px solid white;
-      margin-top: 20px;
-      animation: fadeInImage 2s ease-out;
-    }
+        .content p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
 
-    /* Animation for Profile Image */
-    @keyframes fadeInImage {
-      0% { opacity: 0; transform: scale(0.5); }
-      100% { opacity: 1; transform: scale(1); }
-    }
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #FFD700;
+            text-decoration: none;
+            padding: 10px;
+            border: 2px solid #FFD700;
+            border-radius: 5px;
+        }
 
-    /* Bio Text Styles */
-    .bio-text {
-      font-size: 1.2rem;
-      line-height: 1.8;
-      max-width: 800px;
-      margin: 20px;
-      color: rgba(255, 255, 255, 0.8);
-      animation: fadeInText 2s ease-out;
-    }
-
-    .bio-text p {
-      margin-bottom: 15px;
-    }
-
-    /* Slide-in Panel */
-    .slide-panel {
-      position: fixed;
-      top: 0;
-      right: -100%;
-      width: 300px;
-      height: 100%;
-      background-color: rgba(0, 0, 0, 0.9);
-      color: white;
-      transition: right 0.5s ease-in-out;
-      padding: 20px;
-      z-index: 1000;
-    }
-
-    .slide-panel h2 {
-      font-size: 2rem;
-      margin-bottom: 15px;
-    }
-
-    .slide-panel p {
-      font-size: 1.1rem;
-      line-height: 1.6;
-    }
-
-    .slide-btn {
-      position: absolute;
-      top: 50%;
-      left: -50px;
-      transform: translateY(-50%);
-      background-color: rgba(0, 0, 0, 0.7);
-      color: white;
-      padding: 12px 20px;
-      border-radius: 50%;
-      cursor: pointer;
-      transition: background-color 0.3s ease;
-    }
-
-    .slide-btn:hover {
-      background-color: rgba(255, 255, 255, 0.5);
-    }
-
-    /* Back Button */
-    .back-btn {
-      margin-top: 30px;
-      padding: 12px 20px;
-      font-size: 1.2rem;
-      background-color: rgba(0, 0, 0, 0.7);
-      color: white;
-      border: none;
-      border-radius: 5px;
-      text-decoration: none;
-      transition: all 0.3s ease;
-    }
-
-    .back-btn:hover {
-      background-color: white;
-      color: black;
-      cursor: pointer;
-    }
-
-    /* Keyframe Animations */
-    @keyframes fadeInText {
-      0% { opacity: 0; transform: translateY(50px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+        .back-btn:hover {
+            background-color: #FFD700;
+            color: #000;
+        }
+    </style>
 </head>
 <body>
 
-  <header>
-    <h1>Jony Earl S. Caoalo</h1>
-    <p class="bio-text">Welcome to my personal page. Here's a little about me:</p>
-  </header>
+    <h1>About Jony Earl S. Caoalo</h1>
+    
+    <div class="content">
+        <img src="d.jpg" alt="Jony Earl S. Caoalo">
+        <p>Hi, I'm <strong>Jony Earl S. Caoalo</strong>, a criminology student from the University of the Cordilleras. In addition to my academic pursuits, I am an avid sports enthusiast and amateur mixed martial arts (MMA) fighter. My passion extends to various combat sports, including Wushu Sanda, Muay Thai, and grappling. I am proud to be a member of the University of the Cordilleras Wushu Sanda team (UC Jaguars), where I train alongside some of the Philippines' top MMA talents, particularly at the Lakay Central Gym.</p>
+        
+        <p>My dedication to martial arts is reflected in my participation in prestigious events like the Team Lakay Championship, which has contributed significantly to my growth as an athlete. I continuously strive to refine my skills, motivated by the opportunity to compete at the highest levels.</p>
+        
+        <p>Aside from my athletic endeavors, I am also involved in criminology research. I co-authored a research paper titled <em>"Cases and Challenges in Investigating Cybercrime: The Case of Regional Anti-Cybercrime Unit 1"</em>, published on SSRN on April 8, 2025. The paper sheds light on the complex challenges faced by law enforcement in investigating cybercrimes, using the Regional Anti-Cybercrime Unit 1's experiences as a case study. This research is increasingly relevant given the rise of cybercrimes in the Philippines.</p>
 
-  <!-- Profile Image -->
-  <img src="d.jpg" alt="Jony Earl S. Caoalo" class="profile-image">
-
-  <!-- Bio Text Section -->
-  <div class="bio-text">
-    <p>I am Jony Earl S. Caoalo, a criminology student from the University of the Cordilleras. Alongside my academic journey, I have a strong passion for martial arts and combat sports.</p>
-    <p>I am an amateur mixed martial arts (MMA) fighter and practice Wushu Sanda, Muay Thai, and Grappling. As a proud member of the University of the Cordilleras Wushu Sanda team (Jaguars), I am fortunate to train with some of the Philippines' top MMA talents at UC Jaguars and Lakay Central Gym.</p>
-    <p>My commitment to martial arts extends to participating in Team Lakay Championship events, which has sharpened my skills and solidified my dedication to the sport.</p>
-    <p>Aside from my athletic pursuits, I co-authored the research paper "Cases and Challenges in Investigating Cybercrime: The Case of Regional Anti-Cybercrime Unit 1," which was published on SSRN on April 8, 2025. This paper investigates the challenges law enforcement faces in tackling cybercrimes, with a focus on the experiences of the Regional Anti-Cybercrime Unit 1 in the Philippines.</p>
-    <p>Lastly, I am a part of the Iconics Modeling Agency, where I explore my interests in fashion and modeling.</p>
-  </div>
-
-  <!-- Back Button -->
-  <a href="index.html" class="back-btn">Back to Homepage</a>
-
-  <!-- Slide Panel with Bio Text -->
-  <div class="slide-panel" id="slidePanel">
-    <h2>More About Me</h2>
-    <p>I am Jony Earl S. Caoalo, a criminology student from the University of the Cordilleras. Alongside my academic journey, I have a strong passion for martial arts and combat sports.</p>
-    <p>I am an amateur mixed martial arts (MMA) fighter and practice Wushu Sanda, Muay Thai, and Grappling. As a proud member of the University of the Cordilleras Wushu Sanda team (Jaguars), I am fortunate to train with some of the Philippines' top MMA talents at UC Jaguars and Lakay Central Gym.</p>
-    <p>My commitment to martial arts extends to participating in Team Lakay Championship events, which has sharpened my skills and solidified my dedication to the sport.</p>
-    <p>Aside from my athletic pursuits, I co-authored the research paper "Cases and Challenges in Investigating Cybercrime: The Case of Regional Anti-Cybercrime Unit 1," which was published on SSRN on April 8, 2025. This paper investigates the challenges law enforcement faces in tackling cybercrimes, with a focus on the experiences of the Regional Anti-Cybercrime Unit 1 in the Philippines.</p>
-    <p>Lastly, I am a part of the Iconics Modeling Agency, where I explore my interests in fashion and modeling.</p>
-  </div>
-
-  <!-- Slide Button to Open Panel -->
-  <button class="slide-btn" onclick="toggleSlide()">&#9776;</button>
-
-  <script>
-    // Toggle Slide-in Panel
-    function toggleSlide() {
-      const slidePanel = document.getElementById('slidePanel');
-      if (slidePanel.style.right === '0px') {
-        slidePanel.style.right = '-100%';
-      } else {
-        slidePanel.style.right = '0';
-      }
-    }
-  </script>
+        <p>In addition to my academic and athletic pursuits, I am also a part of the Iconics modeling agency, exploring my interest in fashion and modeling.</p>
+        
+        <a href="index.html" class="back-btn">Back to Homepage</a>
+    </div>
 
 </body>
 </html>
