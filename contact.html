@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Details - Jony Earl S. Caoalo</title>
+    
+    <!-- Link to Font Awesome CDN for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: url('bbb.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            background-color: rgba(0, 0, 0, 0.5); /* Darken the background */
+        }
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+        .back-btn {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            transition: background-color 0.3s ease;
+        }
+        .back-btn:hover {
+            background-color: #ff7f50;
+        }
+
+        /* Contact Details Section */
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            margin: 30px 10%;
+            gap: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+        .container:hover {
+            transform: scale(1.05);
+        }
+        .contact-text {
+            width: 100%;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .contact-text h2 {
+            color: #333;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 2rem;
+        }
+        .contact-details {
+            list-style-type: none;
+            padding: 0;
+            font-size: 1.1rem;
+            color: #333;
+        }
+        .contact-details li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .contact-details li i {
+            margin-right: 10px;
+            color: #ff7f50;
+        }
+        .contact-details a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .contact-details a:hover {
+            color: #ff5733;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                margin: 20px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+        <p>Feel free to reach out to me through the contact details below.</p>
+        <a href="index.html" class="back-btn">Back to Homepage</a>
+    </header>
+
+    <div class="container">
+        <div class="contact-text">
+            <h2>Get in Touch</h2>
+            <ul class="contact-details">
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    <strong>Phone:</strong> <a href="tel:+639925060967">0992 506 0967</a>
+                </li>
+                <li>
+                    <i class="fab fa-facebook"></i>
+                    <strong>Facebook:</strong> <a href="https://www.facebook.com/EarlCaoalo" target="_blank">Earl Caoalo</a>
+                </li>
+                <li>
+                    <i class="fab fa-instagram"></i>
+                    <strong>Instagram:</strong> <a href="https://www.instagram.com/earl_dcc" target="_blank">@earl_dcc</a>
+                </li>
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    <strong>Address:</strong> Purok 1, C. Lichauco, Tayug, Pangasinan
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>

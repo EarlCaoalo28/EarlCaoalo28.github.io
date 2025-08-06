@@ -1,222 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jony Earl S. Caoalo - Home</title>
-    <style>
-        /* Global Reset */
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Universe</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-        html, body {
-            height: 100%;
-            font-family: 'Arial', sans-serif;
-            overflow-x: hidden;
-        }
+    /* Body style */
+    body {
+      font-family: 'Arial', sans-serif;
+      background-image: url('a.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      animation: backgroundAnimation 30s infinite linear;
+    }
 
-        body {
-            background: url('Lucas.jpg') no-repeat center center fixed;
-            background-size: cover;
-            position: relative;
-        }
+    /* Animation for background movement */
+    @keyframes backgroundAnimation {
+      0% { background-position: center; }
+      50% { background-position: left center; }
+      100% { background-position: right center; }
+    }
 
-        /* Particle overlay */
-        .particles {
-            position: fixed;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 1;
-        }
+    /* Header Styles with animations */
+    h1, h2, h3 {
+      text-transform: uppercase;
+      font-weight: bold;
+      -webkit-text-stroke: 2px black; /* Text outline */
+      color: white;
+      animation: fadeIn 1.5s ease-out;
+    }
 
-        /* Animated gradient overlay */
-        .gradient-overlay {
-            position: fixed;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(270deg, rgba(255,204,0,0.3), rgba(0,204,255,0.3));
-            background-size: 400% 400%;
-            animation: gradientAnimation 15s ease infinite;
-            z-index: 2;
-        }
+    h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
 
-        @keyframes gradientAnimation {
-            0% {background-position: 0% 50%;}
-            50% {background-position: 100% 50%;}
-            100% {background-position: 0% 50%;}
-        }
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
 
-        /* Container for homepage content */
-        .container {
-            position: relative;
-            z-index: 3;
-            max-width: 800px;
-            margin: 100px auto;
-            background-color: rgba(0,0,0,0.6);
-            backdrop-filter: blur(10px);
-            padding: 50px 40px;
-            border-radius: 20px;
-            text-align: center;
-            box-shadow: 0 0 30px rgba(0,0,0,0.7);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
+    h3 {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
 
-        .container:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 0 40px rgba(0,0,0,0.9);
-        }
+    /* Navigation Styles */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+      animation: slideIn 1s ease-out;
+    }
 
-        h1 {
-            font-size: 3em;
-            color: #ffffff;
-            -webkit-text-stroke: 1px #000000;
-            margin-bottom: 20px;
-        }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-size: 1.2rem;
+      padding: 12px 18px;
+      border: 2px solid white;
+      border-radius: 5px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
 
-        p.subtitle {
-            font-size: 1.3em;
-            margin-bottom: 40px;
-            -webkit-text-stroke: 0.8px #000000;
-        }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: white;
+      transform: scaleX(0);
+      transform-origin: bottom right;
+      transition: transform 0.3s ease;
+    }
 
-        /* Navigation Buttons */
-        .nav-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-        }
+    nav a:hover {
+      background-color: white;
+      color: black;
+    }
 
-        .nav-buttons a {
-            display: inline-block;
-            padding: 15px 35px;
-            background-color: #ffcc00;
-            color: #000;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1.1em;
-            border-radius: 12px;
-            transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
-            -webkit-text-stroke: 0.5px #000000;
-        }
+    nav a:hover::after {
+      transform: scaleX(1);
+      transform-origin: bottom left;
+    }
 
-        .nav-buttons a:hover {
-            background-color: #e6b800;
-            transform: scale(1.05);
-            box-shadow: 0 0 15px #ffcc00;
-        }
+    /* Footer Styles */
+    footer {
+      margin-top: 50px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.7);
+      animation: fadeIn 2s ease-out;
+    }
 
-        /* Responsive adjustments */
-        @media (max-width: 768px) {
-            .container {
-                margin: 50px 20px;
-                padding: 40px 30px;
-            }
+    footer a {
+      text-decoration: none;
+      color: white;
+      margin: 0 10px;
+    }
 
-            h1 {
-                font-size: 2.2em;
-            }
+    footer a:hover {
+      color: #f39c12;
+    }
 
-            p.subtitle {
-                font-size: 1.1em;
-            }
+    /* Keyframe animations */
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
 
-            .nav-buttons a {
-                padding: 12px 25px;
-                font-size: 1em;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .container {
-                margin: 30px 15px;
-                padding: 30px 20px;
-            }
-
-            h1 {
-                font-size: 1.8em;
-            }
-
-            p.subtitle {
-                font-size: 1em;
-            }
-
-            .nav-buttons a {
-                padding: 10px 20px;
-                font-size: 0.95em;
-            }
-        }
-    </style>
+    @keyframes slideIn {
+      0% { opacity: 0; transform: translateX(-30px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Animated Gradient Overlay -->
-    <div class="gradient-overlay"></div>
+  <header>
+    <h1>Welcome to My Universe</h1>
+    <h2>A Glimpse Into My World</h2>
+    <h3>Discover Who I Am, My Hobbies, and How to Connect</h3>
+  </header>
 
-    <!-- Optional Particle Effects -->
-    <canvas id="particles-js" class="particles"></canvas>
+  <!-- Navigation Section -->
+  <nav>
+    <a href="about.html">About Me</a>
+    <a href="blog.html">My Hobbies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 
-    <!-- Main Content -->
-    <div class="container">
-        <h1>Jony Earl S. Caoalo</h1>
-        <p class="subtitle">Criminology Student | Martial Artist | Model | Researcher</p>
+  <!-- Footer Section -->
+  <footer>
+    <p>Connect with me: </p>
+    <a href="https://www.facebook.com/EarlCaoalo" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com/earl_dcc" target="_blank">Instagram</a>
+  </footer>
 
-        <div class="nav-buttons">
-            <a href="about.html">About Me</a>
-            <a href="blog.html">Hobbies</a>
-            <a href="contact.html">Contact</a>
-        </div>
-    </div>
-
-    <!-- Particle JS Script -->
-    <script>
-        // Simple particle effect
-        const canvas = document.getElementById('particles-js');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-
-        function createParticles(num) {
-            particles = [];
-            for(let i = 0; i < num; i++){
-                particles.push({
-                    x: Math.random() * canvas.width,
-                    y: Math.random() * canvas.height,
-                    r: Math.random() * 2 + 1,
-                    dx: (Math.random() - 0.5) * 0.5,
-                    dy: (Math.random() - 0.5) * 0.5
-                });
-            }
-        }
-
-        function animate() {
-            ctx.clearRect(0,0,canvas.width,canvas.height);
-            particles.forEach(p => {
-                ctx.beginPath();
-                ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
-                ctx.fillStyle = 'rgba(255,255,255,0.7)';
-                ctx.fill();
-                p.x += p.dx;
-                p.y += p.dy;
-
-                if(p.x < 0 || p.x > canvas.width) p.dx *= -1;
-                if(p.y < 0 || p.y > canvas.height) p.dy *= -1;
-            });
-            requestAnimationFrame(animate);
-        }
-
-        createParticles(100);
-        animate();
-    </script>
 </body>
 </html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jony Earl S. Caoalo - My Passions</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: url('o.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+        .back-btn {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            transition: background-color 0.3s ease;
+        }
+        .back-btn:hover {
+            background-color: #ff7f50;
+        }
+
+        /* Bio Section */
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            margin: 30px 10%;
+            gap: 20px;
+        }
+        .bio-text {
+            width: 60%;
+            font-size: 18px;
+            line-height: 1.6;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+        .bio-text:hover {
+            transform: scale(1.05);
+        }
+        .bio-text h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        /* Image Gallery */
+        .image-gallery {
+            width: 35%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .image-gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .image-gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Debut Fight Link */
+        .fight-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .fight-link a {
+            font-size: 1.2rem;
+            color: #fff;
+            background-color: #ff5733;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        .fight-link a:hover {
+            background-color: #ff7f50;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                margin: 20px;
+            }
+            .image-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 480px) {
+            .image-gallery {
+                grid-template-columns: 1fr;
+            }
+            .bio-text {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jony Earl S. Caoalo</h1>
+        <p>Discover My Passions and Journey</p>
+        <a href="index.html" class="back-btn">Back to Homepage</a>
+    </header>
+
+    <div class="container">
+        <!-- Bio Text Section -->
+        <div class="bio-text">
+            <h2>My Life, My Passions</h2>
+            <p>Hey! I'm Jony Earl S. Caoalo, and I live life on my own terms, constantly seeking new challenges and adventures that push me to grow. My hobbies reflect the core of who I am—motorcycle riding, firing, playing the guitar, creating my own songs, and training with some of the best fighters in the world. These activities aren't just pastimes for me—they're the fuel that keeps me going every day.</p>
+
+            <p>Motorcycle riding is my ultimate escape. There’s nothing like the freedom I feel on two wheels, whether it’s the wind rushing past me on an open highway or navigating through challenging terrain. It’s not just a hobby; it’s a lifestyle. Every ride is an opportunity to clear my mind, embrace the unknown, and challenge myself.</p>
+
+            <p>Firing has always been a hobby that sharpens my focus and precision. There's something incredibly satisfying about hitting the target with pinpoint accuracy. It's a skill that requires concentration, patience, and discipline—all qualities that I apply to other aspects of my life.</p>
+
+            <p>Music plays a central role in my journey. Playing the guitar allows me to express what words can’t always capture. Creating my own songs gives me the chance to channel my experiences, emotions, and ideas into something others can connect with. Music has always been my way of telling a story, of speaking to the world in a language that everyone understands.</p>
+
+            <p>But perhaps the most intense of my passions is martial arts. Training with the best fighters in the world has pushed me to the limits of both my body and my mind. Every fight, every sparring session, is a lesson in discipline, strength, and mental toughness. Martial arts has taught me the value of perseverance, and how to face challenges head-on.</p>
+
+            <p>These passions—motorcycle riding, firing, music, and martial arts—define me. They keep me driven, inspired, and constantly evolving. I believe in living life to the fullest, and these activities are how I do it. They make me who I am, and I wouldn’t have it any other way.</p>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="image-gallery">
+            <img src="b.jpg" alt="Memory 1">
+            <img src="ba.jpg" alt="Memory 2">
+            <img src="be.jpg" alt="Memory 3">
+            <img src="bi.jpg" alt="Memory 4">
+            <img src="bo.jpg" alt="Memory 5">
+            <img src="c.jpg" alt="Memory 6">
+            <img src="e.jpg" alt="Memory 7">
+            <img src="el.jpg" alt="Memory 8">
+            <img src="m.jpg" alt="Memory 9">
+            <img src="mai.jpg" alt="Memory 10">
+            <img src="me.jpg" alt="Memory 11">
+            <img src="mi.jpg" alt="Memory 12">
+            <img src="mo.jpg" alt="Memory 13">
+            <img src="mu.jpg" alt="Memory 14">
+            <img src="n.jpg" alt="Memory 15">
+            <img src="p.jpg" alt="Memory 16">
+            <img src="v.jpg" alt="Memory 17">
+            <img src="x.jpg" alt="Memory 18">
+            <img src="z.jpg" alt="Memory 19">
+            <img src="f.jpg" alt="Memory 20">
+            <img src="meme.jpg" alt="Memory 21">
+        </div>
+    </div>
+
+    <!-- Debut Fight Link -->
+    <div class="fight-link">
+        <p>Watch my debut fight, a defining moment in my martial arts career:</p>
+        <a href="https://www.youtube.com/results?search_query=jony+earl+s.+caoalo+vs+brandon+albis" target="_blank">Watch My Debut Fight</a>
+    </div>
+</body>
+</html>
